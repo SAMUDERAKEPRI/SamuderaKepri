@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "741424200805",
+    "project_id": "com-samuderakepri",
+    "storage_bucket": "com-samuderakepri.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:741424200805:android:fba027de522e89ede35a8c",
+        "android_client_info": {
+          "package_name": "com.samuderakepri"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "741424200805-130hrcc4lgt6eo6tmq92d4l15akit801.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.samuderakepri",
+            "certificate_hash": "c2d8eee52cf4bb46dde8c5cdad04d4cde44128a3"
+          }
+        },
+        {
+          "client_id": "741424200805-n4mck845b9eh8cl0i2erbnku6guusti9.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB5jskIZA2yXsqWHdxcFSDkmNpcrFlOpr0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "741424200805-n4mck845b9eh8cl0i2erbnku6guusti9.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
