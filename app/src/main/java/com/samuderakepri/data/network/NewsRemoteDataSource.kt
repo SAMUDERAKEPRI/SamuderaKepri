@@ -319,11 +319,14 @@ class NewsRemoteDataSource {
 
     private fun cleanHtmlParagraphs(html: String): String {
         if (html.isBlank()) return ""
-        val spaced = html
-            .replace(Regex("</p>|</div>|</h[1-6]>|<br\\s*/?>", RegexOption.IGNORE_CASE), "\n\n")
+        val marked = html
+            .replace(Regex("(?is)<(script|style)[^>]*>.*?</\\1>"), "")
+            .replace(Regex("</p>|</div>|</h[1-6]>|</li>|</blockquote>|<br\\s*/?>", RegexOption.IGNORE_CASE), "[[PARA]]")
             .replace(Regex("<[^>]*>"), "")
-        return Html.fromHtml(spaced, Html.FROM_HTML_MODE_LEGACY).toString()
-            .replace(Regex("[ \\t]+\\n"), "\n")
+        return Html.fromHtml(marked, Html.FROM_HTML_MODE_LEGACY).toString()
+            .replace("[[PARA]]", "\n\n")
+            .replace(Regex("[ \\t\\u00A0]+"), " ")
+            .replace(Regex(" *\\n *"), "\n")
             .replace(Regex("\\n{3,}"), "\n\n")
             .trim()
     }

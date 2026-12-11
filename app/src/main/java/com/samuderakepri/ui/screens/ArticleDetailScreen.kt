@@ -126,7 +126,7 @@ fun ArticleDetailScreen(
     }
 
     val paragraphs = remember(article.content) {
-        article.content.split(Regex("\\n\\n+"))
+        article.content.split(Regex("\\n+"))
             .map { it.trim() }
             .filter { it.isNotEmpty() }
     }

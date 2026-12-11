@@ -1,5 +1,7 @@
 package com.samuderakepri.data.model
 
+import com.samuderakepri.BuildConfig
+
 import kotlinx.serialization.Serializable
 import java.net.URLEncoder
 import java.nio.charset.StandardCharsets
@@ -62,8 +64,8 @@ object NewsConstants {
     )
 
     const val PACKAGE_NAME = "com.samuderakepri"
-    const val VERSION_NAME = "2.0.3.0.0"
-    const val VERSION_CODE = 6
+    val VERSION_NAME: String get() = BuildConfig.VERSION_NAME
+    val VERSION_CODE: Int get() = BuildConfig.VERSION_CODE
     const val PSE_NUMBER = "014862.01/DJAI.PSE/07/2024"
 
     const val MOBILE_APP_URL = "https://mobile.samuderakepri.co.id"

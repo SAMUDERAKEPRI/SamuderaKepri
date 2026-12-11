@@ -496,7 +496,7 @@ fun ProfileScreen(
                     )
                     Spacer(modifier = Modifier.height(2.dp))
                     Text(
-                        text = "Versi 2.0.3.0.0 (Build 6)",
+                        text = "Versi ${NewsConstants.VERSION_NAME} (Build ${NewsConstants.VERSION_CODE})",
                         style = MaterialTheme.typography.labelSmall,
                         color = MaterialTheme.colorScheme.onSurfaceVariant,
                         textAlign = TextAlign.Center,
