@@ -28,4 +28,4 @@ Aplikasi berita resmi **PT Media Samudera Kepri** (`com.samuderakepri`) yang dib
 ## Penerbit
 
 **PT Media Samudera Kepri**  
-Situs Resmi: https://samuderakepri.co.id
+Situs Resmi: https://www.samuderakepri.co.id
